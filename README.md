@@ -22,7 +22,7 @@ Aplikasi ini mengintegrasikan **REST API (Supabase)** sebagai sumber data menu d
 * **Cart & Order System**: Manajemen keranjang & total harga otomatis.
 * **Reservation System**: Booking meja real-time tersimpan di Firestore.
 * **Order History**: Riwayat transaksi pengguna.
-* **Animated UI**: Implementasi Lottie Animation & Shimmer Effect.
+* **Animated UI**: Implementasi Hero Animations & Page Animation.
 
 ---
 
@@ -65,7 +65,7 @@ https://github.com/user-attachments/assets/017c8321-dc08-46c6-9e35-37de2fe204bd
 ![WhatsApp Image 2026-01-24 at 17 19 27](https://github.com/user-attachments/assets/49346770-4118-407b-a6b6-2943295524f7)
 ![WhatsApp Image 2026-01-24 at 17 23 28](https://github.com/user-attachments/assets/5611f408-ffc1-493a-85df-4e014729d7ba)
 
-### 📅 Form Reservasi Meja
+### 📅 Reservasi Meja
 ![WhatsApp Image 2026-01-24 at 17 23 47](https://github.com/user-attachments/assets/7ae7aea9-512b-46bb-a753-58230666db8d)
 ![WhatsApp Image 2026-01-24 at 17 24 05](https://github.com/user-attachments/assets/d0b0da7b-2ba9-41d3-b8b4-20a47d0dbf20)
 
