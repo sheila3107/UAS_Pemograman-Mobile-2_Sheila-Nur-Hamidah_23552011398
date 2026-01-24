@@ -32,7 +32,10 @@ Aplikasi ini mengintegrasikan **REST API (Supabase)** sebagai sumber data menu d
 * **API/Database**: Supabase
 
 ---
+## 🔗 Tautan Aplikasi
+https://foodzone-app-sheila.netlify.app/
 
+---
 ## 🎬 Demo Aplikasi
 
 https://github.com/user-attachments/assets/9e696799-c7f3-4459-b49b-c27a4d3c5498
@@ -70,4 +73,3 @@ https://github.com/user-attachments/assets/017c8321-dc08-46c6-9e35-37de2fe204bd
 ![WhatsApp Image 2026-01-24 at 17 29 46](https://github.com/user-attachments/assets/71f59d11-6488-4d2f-8d01-a2ae9e528116)
 ![WhatsApp Image 2026-01-24 at 17 29 53](https://github.com/user-attachments/assets/e909462b-32b1-4a7f-8e61-f27449b803aa)
 
-© 2025 Sheila Nur Hamidah - Teknik Informatika
