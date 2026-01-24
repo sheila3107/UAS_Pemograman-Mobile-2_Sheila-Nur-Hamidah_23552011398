@@ -1,11 +1,10 @@
-FOODZONE - Integrated Dining Experience App
-
-**Tugas Akhir Mata Kuliah Pemrograman Mobile**
-
-| **Nama** | Sheila Nur Hamidah |
-| **NIM** | 23552011398 |
-| **Program Studi** | Teknik Informatika |
-| **Tahun** | 2025 |
+# FOODZONE
+### Integrated Dining Experience App
+**Tugas Akhir Mata Kuliah Pemrograman Mobile**  
+**Nama Mahasiswa : Sheila Nur Hamidah**  
+**NIM : 23552011398**  
+**Program Studi : Teknik Informatika**  
+**Tahun : 2025**
 
 ---
 
